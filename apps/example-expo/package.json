@@ -27,7 +27,7 @@
   "dependencies": {
     "@faker-js/faker": "^10.6.0",
     "@react-native-vector-icons/ant-design": "^14.0.0",
-    "@react-native-vector-icons/material-design-icons": "^14.0.0",
+    "@react-native-vector-icons/material-design-icons": "^14.0.3",
     "@the-polyfills/fetch-sse": "workspace:*",
     "@the-polyfills/get-random-values": "workspace:*",
     "@the-polyfills/random-uuid": "workspace:*",
