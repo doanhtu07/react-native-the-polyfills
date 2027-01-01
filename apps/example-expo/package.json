@@ -31,7 +31,7 @@
     "@the-polyfills/fetch-sse": "workspace:*",
     "@the-polyfills/get-random-values": "workspace:*",
     "@the-polyfills/random-uuid": "workspace:*",
-    "expo": "~58.1.1",
+    "expo": "~58.1.5",
     "expo-constants": "~58.0.16",
     "expo-dev-client": "~58.0.22",
     "expo-font": "~58.0.12",
